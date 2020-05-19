@@ -1,6 +1,7 @@
 ~~ Tutorial for creating custom fish ~~
 
 # Default Config
+![Bluegill Config](https://user-images.githubusercontent.com/65051061/82344340-ebaddf80-99c1-11ea-8475-eee2a1ed5066.png)
 
 # Adding New Fish
 
