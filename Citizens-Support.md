@@ -7,4 +7,4 @@ To allow NPCs from Citizens to work as Blep Fishing markets simply run the comma
 
 > /npc command add bf sellfor \<p>
 
-while looking at them and it will begin working immediately.
+while looking at them and it will begin working immediately. The \<p> is used by the Citizens plugin to insert the using players name into the command being run.
