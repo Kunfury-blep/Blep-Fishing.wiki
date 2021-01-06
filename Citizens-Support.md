@@ -1,0 +1,1 @@
+This page will detail how to setup Blep Fishing to work with the [Citizens](https://www.spigotmc.org/resources/citizens.13811/) plugin
