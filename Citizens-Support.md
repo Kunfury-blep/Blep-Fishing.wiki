@@ -1,1 +1,10 @@
 This page will detail how to setup Blep Fishing to work with the [Citizens](https://www.spigotmc.org/resources/citizens.13811/) plugin
+
+# [NPC Commands](https://wiki.citizensnpcs.co/NPC_Commands)
+NPC Commands give Citizens the ability to run commands either as the server OR as the player clicking on the NPC. 
+
+To allow NPCs from Citizens to work as Blep Fishing markets simply run the command
+
+> /npc command add bf sellfor <p>
+
+while looking at them and it will begin working immediately.
