@@ -5,6 +5,6 @@ NPC Commands give Citizens the ability to run commands either as the server OR a
 
 To allow NPCs from Citizens to work as Blep Fishing markets simply run the command
 
-> /npc command add bf sellfor <p>
+> /npc command add bf sellfor \<p>
 
 while looking at them and it will begin working immediately.
