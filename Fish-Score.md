@@ -5,7 +5,7 @@ The more rare the fish you catch, the higher the score will be. This is why a sm
 
 # Formula
 Fish scores are calculated based on the following formula
-((Fish_Size / Max Size) / [Rarity Value](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Rarity-Value)) * 100
+((Fish_Size / Max Size) / Rarity Value) * 100
 
 Example:
 A bluegill has a max size of 20.0 in. A Bluegill with the following stats was caught:
