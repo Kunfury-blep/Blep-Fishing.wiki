@@ -1,3 +1,6 @@
+## NOTICE ##
+### We are looking for community members to assist with the creation of icons for the fish in Blep Fishing! If you have artistic talent and would like to help, please contact Kunfury in the discord!
+
 This section will show how to set up custom model data in order to show special icons for custom fish.
 
 # What Is Custom Model Data?
