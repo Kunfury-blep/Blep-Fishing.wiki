@@ -1,4 +1,5 @@
-## NOTICE ##
+# NOTICE 
+## ~~~~~~~~~~~~
 ### We are looking for community members to assist with the creation of icons for the fish in Blep Fishing! If you have artistic talent and would like to help, please contact Kunfury in the discord!
 ## ~~~~~~~~~~~~
 
