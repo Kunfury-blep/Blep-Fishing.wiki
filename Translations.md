@@ -4,4 +4,5 @@
 
 Blep Fishing is by default an English plugin. However, thanks to our _**wonderful**_ community we have managed to translate it into other languages. Currently supported languages are:
 
-* List In progress
+* Simplified Chinese
+* Dutch
