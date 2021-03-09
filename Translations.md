@@ -12,4 +12,5 @@ To switch the language open the config and find the "Language Symbol" and set it
 
 Example: 
 For Dutch, set the config in the following way
+
 Language Symbol: nl
