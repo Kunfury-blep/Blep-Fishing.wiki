@@ -42,4 +42,4 @@ Permission: bf.sellfor
 
 Use: /bf sellfor [player]
 
-This plugin was implemented for unofficial [Citizens Support](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Citizens-Support). When entered, the chosen player will be treated as if they had right clicked a fish market sign. Selling the fish currently held, or selling all if they are sneaking.
+This command was implemented for unofficial [Citizens Support](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Citizens-Support). When entered, the chosen player will be treated as if they had right clicked a fish market sign. Selling the fish currently held, or selling all if they are sneaking.
