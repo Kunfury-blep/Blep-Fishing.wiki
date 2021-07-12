@@ -13,5 +13,5 @@ The plugin WILL work without CMD being used, but every fish will look like a sal
 
 
 
-# Upcoming
-Resource pack made by the [Blep Fishing Community](https://discord.gg/7BTVMde) that's already set up for the fish in the default config.
+# Resource Pack
+There is already a premade resource pack that goes hand-in-hand with the default config of the plugin. You can find it [here on Planet Minecraft](https://www.planetminecraft.com/texture-pack/blep-fishing-resources/). This resource pack was put together with the amazing art from one of our community members, Tommy.
