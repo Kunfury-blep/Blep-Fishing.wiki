@@ -1,18 +1,30 @@
 Show ScoreBoard: true
+
 Show Chat: false
+
 Currency Symbol: $
+
 Allow Wandering Traders: false
+
 Wandering Traders Modifier: 1.5
+
 Language Symbol: en
+
 Chat Prefix: '&b[BF]&f '
+
 High Priority: false
+
 Tournament Only: false
+
 Area Permissions: false
+
 World Whitelist: false
+
 Allowed Worlds:
 - WORLD
 - WORLD_THE_END
 - WORLD_NETHER
+
 fish:
   Bluegill:
     Lore: Does it call me Pink Lung?
