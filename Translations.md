@@ -3,6 +3,7 @@ Blep Fishing is by default an English plugin. However, thanks to our _**wonderfu
 * zh - Simplified Chinese - Created by ORCHIDCYAN
 * nl - Dutch - Created by Tommy
 * es - Spanish - Created by DaDiGui
+* pl - Polish - Created by Verni
 
 # How To Use
 To switch the language open the config and find the "Language Symbol" and set it to the language symbol found above.
