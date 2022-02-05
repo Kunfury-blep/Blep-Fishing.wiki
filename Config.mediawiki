@@ -16,6 +16,8 @@ High Priority: false
 
 Tournament Only: false
 
+Announce Legendary: true
+
 Area Permissions: false
 
 World Whitelist: false
