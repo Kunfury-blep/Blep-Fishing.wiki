@@ -43,3 +43,15 @@ Permission: bf.sellfor
 Use: /bf sellfor [player]
 
 This command was implemented for unofficial [Citizens Support](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Citizens-Support). When entered, the chosen player will be treated as if they had right clicked a fish market sign. Selling the fish currently held, or selling all if they are sneaking.
+
+## Tournament
+Permission: bf.admin
+
+Description: Lets the user interact with actively running commands.
+
+Use: /bf Tournament [action] [tournament name]
+
+Available Actions:
+* START - Starts the named tournament if it is not currently running
+* FINISH - Completes the named tournament and rewards players as normal
+* CANCEL - Stops a tournament without rewarding any players
