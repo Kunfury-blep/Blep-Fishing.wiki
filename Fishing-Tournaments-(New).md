@@ -1,5 +1,9 @@
 Fishing Tournaments are a great way to keep players interested on your server! With the overhaul to the system Blep Fishing now supports a VASTLY improved tournament scheduling system in the form of the tournaments.yml file in your Blep Fishing plugin folder.
 
+# Tournament Controls
+### Commands
+Tournament commands can be viewed on the [command page](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands#tournament=).
+
 
 # Config Options
 
