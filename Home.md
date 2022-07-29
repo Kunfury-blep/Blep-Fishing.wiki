@@ -7,6 +7,7 @@ The majority of the content on this wiki comes from people in the community requ
 # Items
 
 # Mechanics
-
+* [Fishing Tournaments](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fishing-Tournaments)
 
 # Useful Topics
+* [Commands](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands)
