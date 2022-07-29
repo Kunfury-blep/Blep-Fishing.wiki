@@ -19,3 +19,8 @@ The Small Fish Bag can be crafted using 2 Leather, 3 String, and 1 of any custom
 Initially the bag will only hold 256 fish initially but is able to be upgraded once filled.
 
 # Upgrading
+Fish Bags are able to be upgraded once they are filled. 
+To upgrade, they need to be combined with the listed item in their item description.
+![Fish Bag Filled](https://i.imgur.com/rD5xAuc.png)
+![Fish Bag Upgrade](https://i.imgur.com/rAxAUhg.png)
+
