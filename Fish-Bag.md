@@ -13,7 +13,9 @@ Removing fish from the bag is equally as easy, with different clicks grabbing di
 ### Fill From Inventory
 
 # Crafting
+The Small Fish Bag can be crafted using 2 Leather, 3 String, and 1 of any custom fish.
 ![Fish Bag Crafting](https://i.imgur.com/c6Ln0Je.png)
 
+Initially the bag will only hold 256 fish initially but is able to be upgraded once filled.
 
 # Upgrading
