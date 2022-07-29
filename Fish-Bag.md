@@ -10,8 +10,10 @@ Removing fish from the bag is equally as easy, with different clicks grabbing di
 
 ### Autofill
 
-### 
+### Fill From Inventory
 
 # Crafting
+![Fish Bag Crafting](https://i.imgur.com/c6Ln0Je.png)
+
 
 # Upgrading
