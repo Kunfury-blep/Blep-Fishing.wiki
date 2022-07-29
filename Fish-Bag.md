@@ -3,14 +3,16 @@ The Fish Bag is an easy way for players to store their (now unstacking) massive 
 
 # Mechanics
 ### Deposit/Withdraw
-Fish can be easily placed into the bag by simply left-clicking them while inside the fish bag.
+Fish can be easily placed into the bag by simply _Left-Clicking _them while inside the fish bag.
 Removing fish from the bag is equally as easy, with different clicks grabbing different fish from the bag.
 ![Fish Bag Button](https://i.imgur.com/GXtqBQd.png)
 
 
 ### Autofill
+Autofill can be toggled by _Left-Clicking _with the bag in your hand. While active, any fish you catch will go immediately into the bag (if there is space).
 
 ### Fill From Inventory
+The bag can fill directly from your inventory by _Right-Clicking _while _Sneaking _with the bag in your hand.
 
 # Crafting
 The Small Fish Bag can be crafted using 2 Leather, 3 String, and 1 of any custom fish.
