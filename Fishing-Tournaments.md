@@ -46,6 +46,13 @@ The type of fish the tournament is for. This can be either the name of a fish de
   Fish Type: Bluegill
 `
 
+### Announce New Winner
+Defines whether or not it will be announced in chat when a player takes the top spot on a tournament.
+
+`
+Announce New Winner: true
+`
+
 ### Use Bossbar
 Whether the tournament will have an associated bossbar displayed to players
 
