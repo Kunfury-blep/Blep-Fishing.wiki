@@ -6,6 +6,7 @@ All text in Blep Fishing is able to be fully customized by server owners through
 ### This section contains all updates done to the messages.yml file so that you can easily check which values you are missing.
 <details>
   <summary>Initial Release - 8/6/22</summary>  
+
   ```yml
   Fish Object:
   value: "&2Value: {curr}{cost}"
