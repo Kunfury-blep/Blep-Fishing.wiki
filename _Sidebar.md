@@ -10,7 +10,7 @@
 * [Treasure](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config-Treasure)
 
 # Compatibility
-* [Translations](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Translations)
+* [Translations](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Translation-Support)
 * [Citizens Support](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Citizens-Support)
 * [Economy Support](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Economy-Support)
 * [Placeholder API](https://github.com/Kunfury-blep/Blep-Fishing/wiki/PlacerholderAPI)
