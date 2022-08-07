@@ -112,13 +112,32 @@ The amount of players required to be online before the tournament will start
 `
 
 ### Minimum Fish
-#Minimum fish a player must catch to be considered a part of the tournament
+Minimum fish a player must catch to be considered a part of the tournament
 
 `
   Minimum Fish: 1 
 `
 
+### Rewards
+Rewards defines the different rewards players will receive depending on where they place in the tournament. Any number is viable and "DEFAULT" will be given to all participants.
 
+Additional information on reward options, as well as how to give more complex custom items, can be found on the [Treasure Config](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config-Treasure)section.
+
+```
+ Rewards:
+    1:
+      - 'CASH: 1000'
+      - 'ITEM: DIAMOND 4'
+      - 'ITEM: DIAMOND 8'
+    2:
+      - 'CASH: 500'
+      - 'ITEM: SEA_LANTERN 1'
+      - 'ITEM: TURTLE_EGG 1'
+    3:
+      - 'ITEM: SEA_PICKLE 1'
+    Default:
+      - 'TEXT: Sorry, you did not win anything.'
+```
 
 
 # Default Config
