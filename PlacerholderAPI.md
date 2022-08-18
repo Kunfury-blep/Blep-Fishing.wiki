@@ -4,8 +4,8 @@
 
 Currently there is only one type of placeholder that can be made through Blep Fishing, though it is highly configurable.
 
-* **`%bf_top {Fish Name} {Player, Fish, Size, Cost, Rarity, Date, Score}%`**
-* **`%bf_Fish Player {Fish ID}%`**
+* **`%bf_top {Fish Name} {PLAYER, FISH, SIZE, COST, RARITY, DATE, SCORE}%`**
+* **`%bf_Fish {PLAYER, FISH, SIZE, COST, RARITY, DATE, SCORE} {Fish ID}%`**
 * **`%bf_tournament {NAME, TIME, FISH_TYPE, PROGRESS, WINNER} {TOURNAMENT}`**
 
 # Examples
