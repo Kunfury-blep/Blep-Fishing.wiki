@@ -11,7 +11,8 @@ Currently there is only one type of placeholder that can be made through Blep Fi
 # Examples
   * %bf_top Bluegill 1%  - This will return varied info on the best Bluegill that has been caught
   * %bf_top Bluegill 1 Player% - This will return the name of the player who caught the largest Bluegill 
-
+  * %bf_tournament Time &bBluegill Bonanza% - Returns the time remaining in the Bluegill Bonanza tournament
+  * %bf_Fish Player c9287d6f-94f7-4746-bcca-f79419295c9e%  - Returns the name of the player who caught the provided fish
 
 # Placeholder Elements
 This section will go over each of the elements of the placeholder and what they reference
