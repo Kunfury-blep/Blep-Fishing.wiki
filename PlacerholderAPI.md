@@ -32,4 +32,4 @@ This section will go over each of the elements of the placeholder and what they 
 * FISH_TYPE - The fish that needs to be caught
 * PROGRESS - Percentage complete of the tournament
 * WINNER - The player who is currently winning
-* <tournament name> - The name of the tournament you want to create. Make sure to include the full name including color codes from the tournaments.yml file
+* \<tournament name> - The name of the tournament you want to create. Make sure to include the full name including color codes from the tournaments.yml file
