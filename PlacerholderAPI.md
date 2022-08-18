@@ -4,7 +4,9 @@
 
 Currently there is only one type of placeholder that can be made through Blep Fishing, though it is highly configurable.
 
-* **%bf_top {Fish Name} {Player, Fish, Size, Cost, Rarity, Date, Score}%**
+* **`%bf_top {Fish Name} {Player, Fish, Size, Cost, Rarity, Date, Score}%`**
+* **`%bf_Fish Player {Fish ID}%`**
+* **`%bf_tournament {NAME, TIME, FISH_TYPE, PROGRESS, WINNER} {TOURNAMENT}`**
 
 # Examples
   * %bf_top Bluegill 1%  - This will return varied info on the best Bluegill that has been caught
