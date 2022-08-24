@@ -1,19 +1,25 @@
-# Common Pages
-* [Commands](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands)
-* [Fishing Tournaments](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fishing-Tournaments)
-* [Custom Model Data](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Custom-Model-Data)
-* [FAQ](https://github.com/Kunfury-blep/Blep-Fishing/wiki/FAQ)
-
 ## Plugin Usage
 - [Installation](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Installation)
+- [Commands](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands)
+- [FAQ](https://github.com/Kunfury-blep/Blep-Fishing/wiki/FAQ)
 
-# Config Help
-* [Config](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config)
-* [Treasure](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config-Treasure)
+## Configuration
+- [Config.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config)
+- [Tournaments.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Tournaments.yml)
+- [Messages.yml]()
+- [Treasure](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Treasure-Config)
+- [Custom Model Data](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Custom-Model-Data)
 
-# Compatibility
-* [Translations](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Translation-Support)
-* [Citizens Support](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Citizens-Support)
-* [Economy Support](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Economy-Support)
-* [Placeholder API](https://github.com/Kunfury-blep/Blep-Fishing/wiki/PlacerholderAPI)
-* [McMMO](https://github.com/Kunfury-blep/Blep-Fishing/wiki/McMMO)
+## Mechanics
+- [Fish Bag](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag)
+- [Fishing Tournaments](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fishing-Tournaments)
+- [Signs](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Signs)
+- [Message In A Bottle]()
+- [Endgame Content]()
+
+## Compatibility
+- [Translations](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Translation-Support)
+- [Economy](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Economy-Support)
+- [Placeholder API](https://github.com/Kunfury-blep/Blep-Fishing/wiki/PlacerholderAPI)
+- [McMMO](https://github.com/Kunfury-blep/Blep-Fishing/wiki/McMMO)
+- [Citizens](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Citizens-Support)
