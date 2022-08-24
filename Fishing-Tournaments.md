@@ -1,8 +1,8 @@
-Fishing Tournaments are a great way to keep players interested on your server! With the overhaul to the system Blep Fishing now supports a VASTLY improved tournament scheduling system in the form of the tournaments.yml file in your Blep Fishing plugin folder.
+Fishing Tournaments are a great way to keep players interested in your server! With the overhaul to the system, Blep Fishing now supports a VASTLY improved tournament scheduling system in the form of the tournaments.yml file in your Blep Fishing plugin folder.
 
 # Tournament Controls
 ### Commands
-Tournament commands can be viewed on the [command page](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands#tournament=).
+Tournament commands can be viewed on the [command page](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands#tournament).
 
 
 # Config Options
@@ -62,7 +62,7 @@ Whether the tournament will have an associated bossbar displayed to players
 
 
 ### Bossbar Timer
-Determines if remaining time will be shown on the bossbar
+Determines if the remaining time will be shown on the bossbar
 
 `
   Bossbar Timer: true
@@ -105,23 +105,23 @@ The max amount of fish that can be caught before the tournament ends. Leave to 0
 `
 
 ### Minimum Players
-The amount of players required to be online before the tournament will start
+The number of players required to be online before the tournament will start
 
 `
   Minimum Players: 5
 `
 
 ### Minimum Fish
-Minimum fish a player must catch to be considered a part of the tournament
+The minimum number of fish a player must catch to be considered a part of the tournament
 
 `
   Minimum Fish: 1 
 `
 
 ### Rewards
-Rewards defines the different rewards players will receive depending on where they place in the tournament. Any number is viable and "DEFAULT" will be given to all participants.
+Rewards define the different rewards players will receive depending on where they place in the tournament. Any number is viable and "DEFAULT" will be given to all participants.
 
-Additional information on reward options, as well as how to give more complex custom items, can be found on the [Treasure Config](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config-Treasure)section.
+Additional information on reward options, as well as how to give more complex custom items, can be found in the [Treasure Config](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config-Treasure)section.
 
 ```
  Rewards:
