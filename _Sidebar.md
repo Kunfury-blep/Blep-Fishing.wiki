@@ -19,6 +19,7 @@
 - [Item Weight](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Item-Weight)
 
 ## Compatibility
+- [Incompatibilities](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Incompatibilities)
 - [Translations](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Translation-Support)
 - [Economy](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Economy-Support)
 - [Placeholder API](https://github.com/Kunfury-blep/Blep-Fishing/wiki/PlacerholderAPI)
