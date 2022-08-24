@@ -4,6 +4,8 @@
 * [Custom Model Data](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Custom-Model-Data)
 * [FAQ](https://github.com/Kunfury-blep/Blep-Fishing/wiki/FAQ)
 
+## Plugin Usage
+- [Installation](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Installation)
 
 # Config Help
 * [Config](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config)
