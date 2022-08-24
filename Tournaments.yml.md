@@ -78,6 +78,9 @@ Additional information on reward options, as well as how to give more complex cu
 
 # Default Config
 
+<details>
+<summary>Default Tournaments Config</summary>
+
 ```yml
 '&6Weekend Tournament':
   Mode: DAY #DAY, HOUR
@@ -163,3 +166,5 @@ Additional information on reward options, as well as how to give more complex cu
     3:
       - 'ITEM: SEA_PICKLE 1'
 ```
+
+</spoiler>
