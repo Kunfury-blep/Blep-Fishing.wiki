@@ -3,19 +3,19 @@
 - [Commands](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands)
 - [FAQ](https://github.com/Kunfury-blep/Blep-Fishing/wiki/FAQ)
 
+## Mechanics
+- [Fish Bag](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag)
+- [Fishing Tournaments](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fishing-Tournaments)
+- [Signs](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Signs)
+- [Message In A Bottle](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Message-in-a-Bottle)
+- [Endgame Content](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Endgame-Content)
+
 ## Configuration
 - [Config.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config)
 - [Tournaments.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Tournaments.yml)
 - [Messages.yml]()
 - [Treasure](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Treasure-Config)
 - [Custom Model Data](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Custom-Model-Data)
-
-## Mechanics
-- [Fish Bag](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag)
-- [Fishing Tournaments](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fishing-Tournaments)
-- [Signs](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Signs)
-- [Message In A Bottle]()
-- [Endgame Content]()
 
 ## Compatibility
 - [Translations](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Translation-Support)
