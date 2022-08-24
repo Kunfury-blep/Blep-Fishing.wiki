@@ -1,4 +1,3 @@
-# Incompatibilities
 Blep Fishing is set up to be as compatible as possible with just about any plugin. Incompatibilities may exist, but most, if not all, can be fixed with some simple reconfigurations.
 
 ## **KNOWN INCOMPATIBILITIES**
