@@ -16,6 +16,7 @@
 - [Messages.yml]()
 - [Treasure](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Treasure-Config)
 - [Custom Model Data](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Custom-Model-Data)
+- [Item Weight](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Item-Weight)
 
 ## Compatibility
 - [Translations](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Translation-Support)
