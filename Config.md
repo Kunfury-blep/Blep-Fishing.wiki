@@ -561,50 +561,7 @@ fish:
 </details>
 
 ## Treasure
-`Legendary Casket:`
->The Name of the Casket
-
-`Weight:`
->The chance of catching the casket. For more information on Item Weights click here.
-
-`Prefix:`
->The color code that the item name will be
-
-`ModelData:`
->The Custom Model Data that the item will use
-
-`Drop Table:`
->Items available within the drop table
-
-The drop table has three options for treasure types: Money, Simple Items, and Complex Items
-
-**Money**
-
-`CASH: <Amount>`
-
-ex:
-
-`CASH: 1500` Would give the player 1500 currency through the economy.
-
-Simple Items
-
-`ITEM: <Item Type> <Amount>`
-
-ex:
-
-`ITEM: DIAMOND_BLOCK 5` Would give the player 5 Diamond Blocks
-
-**Complex Items**
-
-Complex items can be a little strange to setup initially but allow you to define specific items to use as rewards. Meaning any custom item created through other plugins should be fully compatible!
-
-`BYTE: <Item Data>`
-
-The item data of an item can be obtained by running /bf GetData which will copy the data of the item held in your hand onto your systems clipboard.
-
-**Example Usage:**
-
-`BYTE:rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABHQAAj09dAABdnQABHR5cGV0AARtZXRhdXEAfgAGAAAABHQAHm9yZy5idWtraXQuaW52ZW50b3J5Lkl0ZW1TdGFja3NyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHAAAAwhdAALRklTSElOR19ST0RzcQB+AABzcQB+AAN1cQB+AAYAAAAEcQB+AAh0AAltZXRhLXR5cGV0AAxkaXNwbGF5LW5hbWV0AAhlbmNoYW50c3VxAH4ABgAAAAR0AAhJdGVtTWV0YXQAClVOU1BFQ0lGSUN0ABl7InRleHQiOiJSb2Qgb2YgRGVzdGlueSJ9c3EAfgADdXEAfgAGAAAAA3QABExVUkV0AAdNRU5ESU5HdAAKRFVSQUJJTElUWXVxAH4ABgAAAANzcQB+AA4AAAADc3EAfgAOAAAAAXEAfgAi`
+For a detailed explanation of configuring treasure, click [here](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Treasure-Config).
 
 <details>
 <summary>Default Treasure Config</summary>
