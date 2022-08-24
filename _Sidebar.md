@@ -6,7 +6,7 @@
 ## Mechanics
 - [Fish Bag](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag)
 - [Fishing Tournaments](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fishing-Tournaments)
-- [Signs](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Signs)
+- [Leaderboard Signs](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Signs)
 - [Message In A Bottle](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Message-in-a-Bottle)
 - [Endgame Content](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Endgame-Content)
 
