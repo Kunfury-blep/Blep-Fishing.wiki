@@ -15,7 +15,7 @@ If you'd like an easy-to-use configuration web panel, check it out [here](https:
 > Only recommended using if you are experiencing incompatibilities with other custom drop plugins.
 
 `Enable Tournaments: false`
-> Used to completely disable or enable the tournament system within Blep Fishing.
+> Used to completely disable or enable the [tournament system](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fishing-Tournaments) within Blep Fishing.
 
 `Tournament Only: false`
 > If set to true, custom fish added with Blep Fishing will only be able to be caught during tournaments
@@ -27,16 +27,16 @@ If you'd like an easy-to-use configuration web panel, check it out [here](https:
 > Enables server-wide broadcasts when players catch Legendary fish
 
 `Use Economy: true`
-> If disabled, selling custom fish through Blep Fishing will not function.
+> If disabled, selling custom fish through Blep Fishing will not function. Also requires compatible economy plugins, view more [here](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Economy-Support).
 
 `Enable Fish Bags: true`
-> If disabled, fish bags will not be able to be crafted or used
+> If disabled, [Fish Bags](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag) will not be able to be crafted or used
 
 `Currency Symbol: $`
 > Used to change the economy symbol that is displayed in the plugin
 
 `Enable All Blue: true`
-> Used to enable/disable the endgame fishing area
+> Used to enable/disable the endgame fishing area, [All Blue](https://github.com/Kunfury-blep/Blep-Fishing/wiki/All-Blue).
 
 `Permanent All Blue: true`
 > If disabled, a zone with limited fish will spawn for each compass crafted
@@ -132,13 +132,13 @@ Allowed Worlds:
 > The maximum size the fish can be
 
 `    ModelData: 1`
-> The Custom Model Data the fish will use
+> The [Custom Model Data](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Custom-Model-Data) the fish will use
 
 `    Base Price: 10`
-> The Base Price for the fish. For more information on how fish value is calculated, view Fish Value.
+> The Base Price for the fish. For more information on how fish value is calculated, view [Fish Value](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Value).
 
 `    Area: Temperate`
-> The Area the fish can be caught in
+> The Area the fish can be caught in. For more information on areas, view [Biome Areas](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Biome-Areas).
 
 `    Min Height: 0`
 > The minimum y height the fish can be caught at
