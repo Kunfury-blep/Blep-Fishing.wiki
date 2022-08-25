@@ -24,6 +24,8 @@ The default Blep Fishing config contains overrides for the following Materials a
 
 `HEART_OF_THE_SEA` #1
 
+`COMPASS` #1
+
 As long as you don't have any pre-existing Custom Model Data with these Material IDs, the Blep Fishing textures and any pre-existing Custom Model Data will work flawlessly in conjunction with one another.
 
 If you have conflicts with these, you would just need to reconfigure either the predicates in the [Blep Fishing Resource Pack](https://www.planetminecraft.com/texture-pack/blep-fishing-resources/)/Your Resource Pack or the Custom Model Data configured within the plugin that adds custom items to your server, and then change the `Model Data:` value for the fish to their new Custom Model Data/Predicate #. 
