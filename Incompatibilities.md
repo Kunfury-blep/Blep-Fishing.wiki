@@ -8,7 +8,7 @@ If you discover one, feel free to post it in the [Blep Addons Discord](https://d
 ## **POSSIBLE INCOMPATIBILITIES**
 
 ### Fishing Plugins
-While untested, Blep Fishing likely won't be able to be used with other Fishing plugins or plugins that override the default fishing event. _(The notable exception being McMMO, which was made compatible with Blep Fishing in update 1.7, see [McMMO Compatibility](https://github.com/Kunfury-blep/Blep-Fishing/wiki/McMMO))_ 
+While untested, Blep Fishing likely won't be able to be used with other Fishing plugins or plugins that override the default fishing event. _(A notable exception is McMMO, which was made compatible with Blep Fishing in update 1.7, see [McMMO Compatibility](https://github.com/Kunfury-blep/Blep-Fishing/wiki/McMMO))_ 
 
 ### Custom Loot Tables
 Blep Fishing doesn't add any loot tables to the game, and instead simply replaces the default fish AFTER they've been caught. This means that it is possible to use Blep Fishing in conjunction with a plugin that modifies loot tables, as long as it doesn't override the default fishing event. You would just have to keep this in mind in terms of balancing. If you, for example, added 1 Diamond as a possible fishing loot with a chance of 50%, and cod/salmon at 50%, you would have a 50% chance of catching a Blep Fishing fish, as Blep fishing does not interact with Minecraft until a fish is actually caught. 
