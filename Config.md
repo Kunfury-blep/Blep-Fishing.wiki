@@ -480,6 +480,8 @@ fish:
 'Biomes:'
 > What biomes will be included in this Area.
 
+For a full explanation of the biomes areas, refer [here](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Biome-Areas).
+
 <details>
 <summary>Default Areas</summary>
 
