@@ -47,6 +47,8 @@ This page will give details about available commands within Blep Fishing
 
 **Usage:** `/bf claim`
 
+---
+
 # Admin Commands
 ## Admin
 >Opens the admin control panel
