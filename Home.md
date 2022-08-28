@@ -2,15 +2,19 @@
 
 Welcome to the [Blep Fishing](https://www.spigotmc.org/resources/blep-fishing.78555/) wiki!
 
-The majority of the content on this wiki comes from community requests through [the plugin's Discord, found here](https://discord.gg/fubVT4H). So if you're confused about something and would like more info, please feel free to ask.
+The sidebar to the right contains a list of categories and useful pages with all the information you need to configure Blep Fishing to your liking. If you have any specific questions, feel free to hop into [the plugin's Discord, found here](https://discord.gg/fubVT4H), and someone will be glad to help you out!
 
 # Some Useful Pages to Get You Started
 
-# Items
-* [Fish Bag](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag)
+## Installation/Use
+* [Installing Blep Fishing](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Installation)
+* [Blep Fishing's Commands](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands)
 
-# Mechanics
+## Mechanics
+* [Fish Bag](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag)
 * [Fishing Tournaments](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fishing-Tournaments)
 
-# Useful Topics
-* [Commands](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands)
+## Config Files
+* [Config.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config)
+* [Tournaments.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Tournaments.yml)
+* [Messages.yml]()
