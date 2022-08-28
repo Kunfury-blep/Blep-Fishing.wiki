@@ -2,7 +2,7 @@
 
 Welcome to the [Blep Fishing](https://www.spigotmc.org/resources/blep-fishing.78555/) wiki!
 
-The sidebar to the right contains a list of categories and useful pages with all the information you need to configure Blep Fishing to your liking. If you have any specific questions, feel free to hop into [the plugin's Discord, found here](https://discord.gg/fubVT4H), and someone will be glad to help you out!
+The sidebar to the right contains a list of categories and useful pages with all the information you need to configure Blep Fishing to your liking. If you have any specific questions, feel free to hop into [the plugin's Discord](https://discord.gg/fubVT4H), and someone will be glad to help you out!
 
 # Some Useful Pages to Get You Started
 
