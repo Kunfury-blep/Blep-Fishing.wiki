@@ -10,6 +10,8 @@ This page will give details about available commands within Blep Fishing
 ## Leaderboard
 >Displays a leaderboard of the selected fish. If "all" is entered, will show a leaderboard of all fish together. If a position is entered, the leaderboard will start from that spot. The leaderboard will show a maximum of 5 spots.
 
+>Hovering over the fish name in the leaderboard will provide more information on the specific catch, like the size, value, time caught, etc.
+
 **Aliases:** `lb`, `leader`, `leaderboard`
 
 **Usage:** `/bf leaderboard [fish] {position}`
