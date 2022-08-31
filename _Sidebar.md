@@ -15,7 +15,7 @@
 ## Configuration
 - [Config.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config)
 - [Tournaments.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Tournaments.yml)
-- [Messages.yml]()
+- [Messages.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Messages.yml)
 - [Custom Model Data](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Custom-Model-Data)
 - [Item Weight](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Item-Weight)
 - [Treasure](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Treasure-Config)
