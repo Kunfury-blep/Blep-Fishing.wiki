@@ -4,77 +4,77 @@ If you'd like an easy-to-use configuration web panel, check it out [here](https:
 
 ## Main Config
 
-`Show ScoreBoard: true` 
+### `Show ScoreBoard: true` 
 > Enables the scoreboard that shows information about a player's catch, including Fish Name, Rarity, and Length
 
-`Show Chat: false`
+### `Show Chat: false`
 > Enables a chat message to the player every time a fish is caught with the name of the fish
 
-`High Priority: false`
+### `High Priority: false`
 > Enables High Priority for the Blep Fishing plugin.                                
 > Only recommended using if you are experiencing incompatibilities with other custom drop plugins.
 
-`Enable Tournaments: false`
+### `Enable Tournaments: false`
 > Used to completely disable or enable the [tournament system](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fishing-Tournaments) within Blep Fishing.
 
-`Tournament Only: false`
+### `Tournament Only: false`
 > If set to true, custom fish added with Blep Fishing will only be able to be caught during tournaments
 
-`Area Permissions: false`
+### `Area Permissions: false`
 > 
 
-`Announce Legendary: true`
+### `Announce Legendary: true`
 > Enables server-wide broadcasts when players catch Legendary fish
 
-`Use Economy: true`
+### `Use Economy: true`
 > If disabled, selling custom fish through Blep Fishing will not function. Also requires compatible economy plugins, view more [here](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Economy-Support).
 
-`Enable Fish Bags: true`
+### `Enable Fish Bags: true`
 > If disabled, [Fish Bags](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag) will not be able to be crafted or used
 
-`Currency Symbol: $`
+### `Currency Symbol: $`
 > Used to change the economy symbol that is displayed in the plugin
 
-`Enable All Blue: true`
+### `Enable All Blue: true`
 > Used to enable/disable the endgame fishing area, [All Blue](https://github.com/Kunfury-blep/Blep-Fishing/wiki/All-Blue).
 
-`Permanent All Blue: true`
+### `Permanent All Blue: true`
 > If disabled, a zone with limited fish will spawn for each compass crafted
 
-`All Blue Fish: 2000`
+### `All Blue Fish: 2000`
 > The amount of fish available in the Endgame Zone. Does nothing if Permanent All Blue is set to true.
 
-`Endgame Radius: 32`
+### `Endgame Radius: 32`
 > The size of the endgame zone. Larger sizes may make it more difficult to find an appropriate location
 
-`Endgame Area: Ocean`
+### `Endgame Area: Ocean`
 > The area for the endgame zone to generate in
 
-`Endgame Mob Chance: 2`
+### `Endgame Mob Chance: 2`
 > The chance of fishing up monsters in the endgame zone
 
-`Allow Wandering Traders: false`
+### `Allow Wandering Traders: false`
 > Enables/Disables trading custom fish with Wandering Traders.
 
-`Wandering Traders Modifier: 1.5`
+### `Wandering Traders Modifier: 1.5`
 > The modifier for selling fish to Wandering Traders. Does nothing if Allow Wandering Traders is set to False
 
-`Enable Treasure: true`
+### `Enable Treasure: true`
 > Enables/Disables the treasure system
 
-`Treasure Chance: 5`
+### `Treasure Chance: 5`
 > The chance to catch a treasure item
 
-`Parrot Treasure Bonus: 5`
+### `Parrot Treasure Bonus: 5`
 > The bonus chance to catch treasure for players with a parrot on their shoulder
 
-`Boat Treasure Bonus: 5`
+### `Boat Treasure Bonus: 5`
 > The bonus chance to catch treasure for players riding in a boat
 
-`World Whitelist: false`
+### `World Whitelist: false`
 > Used to enable/disable the world whitelist. Can be used to disable catching custom fish in certain worlds, or to set up a specific world you have to be in to catch custom fish.
 
-`Allowed Worlds:`                           
+### `Allowed Worlds:`                           
   `- WORLD`                       
   `- WORLD_THE_END`                     
   `- WORLD_NETHER`
