@@ -119,31 +119,31 @@ Allowed Worlds:
 ## Fish
 `fish:`
 
-`  Bluegill:`
+### `  Bluegill:`
 > The name of the custom fish
 
-`    Lore: Does it call me Pink Lung?`
+### `    Lore: Does it call me Pink Lung?`
 > The custom lore line of the fish
 
-`    Min Size: 5`
+### `    Min Size: 5`
 > The minimum size the fish can be
 
-`    Max Size: 15`
+### `    Max Size: 15`
 > The maximum size the fish can be
 
-`    ModelData: 1`
+### `    ModelData: 1`
 > The [Custom Model Data](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Custom-Model-Data) the fish will use
 
-`    Base Price: 10`
+### `    Base Price: 10`
 > The Base Price for the fish. For more information on how fish value is calculated, view [Fish Value](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Value).
 
-`    Area: Temperate`
+### `    Area: Temperate`
 > The Area the fish can be caught in. For more information on areas, view [Biome Areas](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Biome-Areas).
 
-`    Min Height: 0`
+### `    Min Height: 0`
 > The minimum y height the fish can be caught at
 
-`    Max Height: 0`
+### `    Max Height: 0`
 > The maximum y height the fish can be caught at
 
 
@@ -437,16 +437,16 @@ fish:
 </details>
 
 ## Rarities
-`Legendary:`
+### `Legendary:`
 > The name of the rarity
 
-  `Weight: 5`
+###   `Weight: 5`
 > The weight of the rarity. For more information about Item Weights, view Item Weights.
 
-  `Color Code: 6`
+###   `Color Code: 6`
 > The Color Code that the rarity will display as
 
-  `Price Mod: 10`
+###   `Price Mod: 10`
 > How much the value of a fish will be multiplied by when caught at this rarity
 
 <details>
@@ -474,10 +474,10 @@ fish:
 </details>
 
 ## Areas
-'Cold:'
+### 'Cold:'
 > The name of the area, what will go into the Area: line of fish.
 
-'Biomes:'
+### 'Biomes:'
 > What biomes will be included in this Area.
 
 For a full explanation of the biomes areas, refer [here](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Biome-Areas).
