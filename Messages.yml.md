@@ -10,6 +10,8 @@ For an easy-to-use web configuration panel, click [here](https://kunfury-blep.gi
 
 # Messages.yml Sections
 
+THIS PAGE IS UNDER CONSTRUCTION
+
 ## Fish Object:
 
 ### value: 
@@ -195,7 +197,268 @@ The second line of the message sent to players notifying them of unclaimed rewar
 ### notRunning:
 > Default: `"{tournament} is not currently running."`
 
-> THE REST OF THIS WIKI WILL BE AVAILABLE SOON
+## Player Panel:
+
+### title:
+> Default: ``
+
+### noTournaments:
+> Default: ``
+
+### singleTournament:
+> Default: ``
+
+### multiTournaments:
+> Default: ``
+
+### quests:
+> Default: ``
+
+### collection:
+> Default: ``
+
+### comingSoon:
+> Default: ``
+
+### Help:
+
+This section contains all the lore messages located in the Blep Fishing Player panel, accessible with `/bf` or `/bf help`
+
+#### title:
+> Default: ``
+
+#### lb:
+> Default: ``
+
+#### reload:
+> Default: ``
+
+#### claim:
+> Default: ``
+
+#### admin:
+> Default: ``
+
+#### tourney:
+> Default: ``
+
+#### getData:
+> Default: ``
+
+#### config:
+> Default: ``
+
+## Signs:
+
+### fish:
+> Default: ``
+
+### market:
+> Default: ``
+
+### marketTitle:
+> Default: ``
+
+### noRank:
+> Default: ``
+
+### noFish:
+> Default: ``
+
+## System:
+
+### announceCatch:
+> Default: ``
+
+### adminReq:
+> Default: ``
+
+### inventoryFull:
+> Default: ``
+
+### prefix:
+> Default: ``
+
+### noPerm:
+> Default: ``
+
+### noComm:
+> Default: ``
+
+### reload:
+> Default: ``
+
+### itemReceive:
+> Default: ``
+
+### debugFish:
+> Default: ``
+
+### debugEnabled:
+> Default: ``
+
+### debugDisabled:
+> Default: ``
+
+## Admin:
+
+### panelTitle:
+> Default: ``
+
+### getDataClick:
+> Default: ``
+
+### Spawn:
+
+This section contains all the messages that are returned to Admins using the `/bf spawn` command
+
+#### noName:
+> Default: ``
+
+#### success:
+> Default: ``
+
+#### limit:
+> Default: ``
+
+#### validAmount:
+> Default: ``
+
+#### validFish:
+> Default: ``
+
+#### validTreasure:
+> Default: ``
+
+## Equipment:
+
+### Fish Bag:
+
+The lore, name, and messages pertaining to the [Fish Bag](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag) are located in this section.
+
+#### basename:
+> Default: ``
+
+#### autoPickup:
+> Default: ``
+
+#### pickupEnabled:
+> Default: ``
+
+#### pickupDisabled:
+> Default: ``
+
+#### depositAll:
+> Default: ``
+
+#### upgradeReady:
+> Default: ``
+
+#### upgradeHint:
+> Default: ``
+
+#### descSmall:
+> Default: ``
+
+#### noSpace:
+> Default: ``
+
+#### noFish:
+> Default: ``
+
+#### addFish:
+> Default: ``
+
+#### oldVersion:
+> Default: ``
+
+#### stored:
+> Default: ``
+
+#### largest:
+> Default: ``
+
+#### withdrawSmall:
+> Default: ``
+
+#### withdrawLarge:
+> Default: ``
+
+#### shift:
+> Default: ``
+
+#### smallBag:
+> Default: ``
+
+#### medBag:
+> Default: ``
+
+#### largeBag:
+> Default: ``
+
+#### giantBag:
+> Default: ``
+
+## Economy:
+
+### noValue:
+> Default: ``
+
+### confirmSellAll:
+> Default: ``
+
+### sellBagHint:
+> Default: ``
+
+### sellBagConfirm:
+> Default: ``
+
+### finishSale:
+> Default: ``
+
+### noEconomy:
+> Default: ``
+
+### noPlayer:
+> Default: ``
+
+## Endgame:
+
+### areaname:
+> Default: ``
+
+### Compass:
+
+#### name:
+> Default: ``
+
+#### lore:
+> Default: ``
+
+#### hint:
+> Default: ``
+
+#### announce:
+> Default: ``
+
+## PAPI
+
+### Tournament:
+
+#### default:
+> Default: ``
+
+#### notRunning:
+> Default: ``
+
+#### noneCaught:
+> Default: `"None Caught"`
+
+### Fish:
+
+#### notFound:
+> Default: `"Fish Not Found"`
+
 
 
 # Default Config
