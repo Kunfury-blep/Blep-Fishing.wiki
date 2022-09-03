@@ -1,6 +1,5 @@
 # Description
-All text in Blep Fishing is able to be fully customized by server owners through the use of the included messages.yml file in your Blep Fishing plugin folder. This page is meant to act as a dictionary for all the different text in that file.
-
+All text in Blep Fishing is able to be fully customized by server owners through the use of the included [messages.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Messages.yml) file in your Blep Fishing plugin folder. 
 
 # Updates
 ### This section contains all updates done to the messages.yml file so that you can easily check which values you are missing.
