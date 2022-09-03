@@ -4,10 +4,13 @@
 - [FAQ](https://github.com/Kunfury-blep/Blep-Fishing/wiki/FAQ)
 
 ## Mechanics
+- [Treasure](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Treasure)
+  - [Casket](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Casket)
+  - [Message In A Bottle](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Message-in-a-Bottle)
+  - [Compass Piece](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Compass#compass-pieces)
 - [Fish Bag](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag)
 - [Fishing Tournaments](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fishing-Tournaments)
 - [Leaderboard Signs](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Signs)
-- [Message In A Bottle](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Message-in-a-Bottle)
 - [Endgame Content](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Endgame-Content)
   - [All Blue](https://github.com/Kunfury-blep/Blep-Fishing/wiki/All-Blue)
   - [Compass](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Compass)
