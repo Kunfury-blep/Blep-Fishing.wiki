@@ -17,4 +17,4 @@ The sidebar to the right contains a list of categories and useful pages with all
 ## Config Files
 * [Config.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config)
 * [Tournaments.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Tournaments.yml)
-* [Messages.yml]()
+* [Messages.yml](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Messages.yml)
