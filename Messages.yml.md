@@ -64,6 +64,137 @@ The message a player will receive after opening a Casket
 
 `{casket}` - Will return with the name of the casket the player opened.
 
+### noEcon:
+> Default: `"Unable to open Casket. You would have found currency but no economy was found."`
+
+The message a player will receive when attempting to open a casket, in which the result was money, when economy is not set up.
+
+### bottle:
+> Default: `"&dMessage in a Bottle"`
+
+The name of the [Message in a Bottle](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Message-in-a-Bottle) item.
+
+### letter:
+> Default: `"&fCrumpled Letter"`
+
+The name of the Crumpled Letter item, received from opening a [Message in a Bottle](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Message-in-a-Bottle).
+
+---
+
+## Tournament
+
+### Type:
+
+#### description:
+> Default: `"Catch the {type} {fish} to win!"`
+
+The description of the current tournament running, seen by players
+
+`{type}` - The Placeholder for the type of tournament running.
+
+`{fish}` - The Placeholder for the Fish Name.
+
+#### largest:
+> Default: `"Largest"`
+
+The type description for the "Largest" Tournament type.
+
+#### smallest:
+> Default: `"Smallest"`
+
+The type description for the "Smallest" Tournament type.
+
+#### expensive:
+> Default: `"Most Expensive"`
+
+The type description for the "Most Expensive" Tournament type.
+
+#### cheapest:
+> Default: `"Cheapest"`
+
+The type description for the "Cheapest" Tournament type.
+
+#### score:
+> Default: `"Best"`
+
+The type description for the "Highest Score" Tournament type.
+
+#### amount:
+> Default: `"Most"`
+
+The type description for the "Most Caught" Tournament type.
+
+### noneCaughtItem:
+> Default: `"No Fish Caught Yet"`
+
+The message that appears in situations where no fish have been caught
+
+### newBest:
+> Default: `"{player} just took the top spot in the {tournament}&f with a {rarity} {fish}!"`
+
+The message that is broadcasted to the server when a player takes the lead in a tournament.
+> Can be toggled on/off with `Announce New Winner: True` in Tournaments.yml.
+
+### allFish:
+> Default: `"Fish"`
+
+### noneCaught:
+> Default: `"No {fish} were caught before the tournament ended, no rewards have been given."`
+
+The message broadcasted to the server when a tournament ends with no qualifying participants
+
+### start:
+> Default: `"The {tournament} &fFishing Contest has begun!"`
+
+The broadcast sent when a tournament is started
+
+### leaderboard:
+> Default: `"&l-- Tournament Leaderboard - Hover For Info --"`
+
+The top line in the tournament leaderboard chat
+
+### noRewards:
+> Default: `"You do not have any rewards to claim."`
+
+The message sent when a player attempts to claim rewards with `/bf claim` with no rewards available.
+
+### claimRewards:
+> Default: `"You have {amount} rewards left to be claimed!"`
+
+The message sent to players notifying them of unclaimed rewards.
+
+### claimRewards2:
+> Default: `"Type &b/bf claim &fto receive them!"`
+
+The second line of the message sent to players notifying them of unclaimed rewards.
+
+### panelName:
+> Default: `"Fishing Tournaments"`
+
+### empty:
+> Default: `"No Fishing Tournaments are currently running."`
+
+### inactive:
+> Default: `"Tournaments are not enabled on this server."`
+
+### starting:
+> Default: `"Starting {tournament}."`
+
+### noTournament:
+> Default: `"Please provide a valid tournament name."`
+
+### noAction:
+> Default: `"Please provide the type of tournament action you would like to perform."`
+
+### noName:
+> Default: `"Please provide the name of the tournament you would like to {action}."`
+
+### cancel:
+> Default: `"{tournament} successfully canceled."`
+
+### notRunning:
+> Default: `"{tournament} is not currently running."`
+
 > THE REST OF THIS WIKI WILL BE AVAILABLE SOON
 
 
