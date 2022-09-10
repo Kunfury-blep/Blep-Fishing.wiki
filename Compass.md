@@ -8,17 +8,15 @@ The "Compass to the All Blue" can be combined at a smithing table using compass 
 
 ![Compass Piece](https://i.imgur.com/lyD219P.png)
 
-Compass Pieces can be fished up by players.
+Compass Pieces are special treasure that players have a chance of fishing up. If enabled in the config, there will be a unique compass piece in each valid area.
 
-When you Right-Click with a compass piece equipped, a configurable message will pop-up displaying a hint to the next location they should fish in to find another compass piece.
+When Right-Clicked, the compass pieces will give the player a hint towards the next area they should fish in to find another compass piece.
 <details>
 <summary>Biome Hint Message</summary>
 
 ![](https://github.com/Nibrock/nibrock/blob/main/assets/blepassets/nextbiomehint.png?raw=true)
 
 </details>
-
-There is a unique compass piece found in each area from the config that has the config option enabled.
 
 ```yml
   Ocean:
