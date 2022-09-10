@@ -1,5 +1,5 @@
 # Compass
-The "Compass to the All Blue" is a custom compass introduced with Blep Fishing, that allows for expansive and feature-rich endgame content. 
+The "Compass to the All Blue" is a custom compass introduced with Blep Fishing, that allows for expansive and feature-rich [Endgame Content](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Endgame-Content). 
 
 ![Compass to the All Blue](https://i.imgur.com/aE8eA0M.png)
 
