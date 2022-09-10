@@ -5,6 +5,9 @@ The "Compass to the All Blue" is a custom compass introduced with Blep Fishing, 
 The "Compass to the All Blue" can be combined at a smithing table using compass pieces fished up by the player. 
 
 ## Compass Pieces
+
+![Compass Piece](https://i.imgur.com/lyD219P.png)
+
 Compass Pieces can be fished up by players.
 
 When you Right-Click with a compass piece equipped, a configurable message will pop-up displaying a hint to the next location they should fish in to find another compass piece.
