@@ -317,10 +317,12 @@ For a full list of Vanilla Biomes, including removed/old biomes, refer to [this 
 </details>
 
 ### Custom Biomes
-You can enable Blep Fish to be caught in custom biomes by using the biome name `CUSTOM`
-More in-depth support, including individual biomes, is underway.
+~~You can enable Blep Fish to be caught in custom biomes by using the biome name `CUSTOM`
+More in-depth support, including individual biomes, is underway.~~
 
+Custom Biomes are no longer supported as they require very specific code implementations for each separate version of Minecraft and the work required to upkeep this sort of support is not something I am able to handle. This is unfortunately a limitation with Spigot/Bukkit/Paper itself and I have been unable to find a workaround. If you have the know-how and would like to implement this feature yourself, please let me know in the [Community Discord](https://discord.gg/vuBCHngkFH)as I'd love to discuss it with you!
 
+\- Kunfury
 
 
 
