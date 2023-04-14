@@ -1,3 +1,5 @@
+Blep Fishing now includes [WorldGuard](https://dev.bukkit.org/projects/worldguard) support, allowing for custom flags to be set for different regions to impact player fishing.
+
 # Custom Flags
 - bf-area \<Area Name>
   - Sets the Region to be treated as a specific [Fishing Area](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Config#areas)
@@ -15,3 +17,11 @@ For example, if a player is fishing in a spot with two regions defined on it tha
 ![](https://i.imgur.com/1Aigiax.png)
 
 They will be able catch either a Bluegill or a Catfish, the area flag will be ignored as it is always ignored if there is a fish flag defined.
+
+# Command Examples
+- /rg flag Region_Name bf-area Jungle
+  - Sets the WorldGuard Region to be treated as a Jungle fishing area
+- /rg flag Region_Name bf-fish Smallmouth Bass
+  - Sets the WorldGuard Region to allow only Smallmouth Bass to be caught
+- /rg flag Region_Name bf-endgame true
+  - Sets the WorldGuard region to be treated as the All Blue
