@@ -32,3 +32,4 @@
 - [Placeholder API](https://github.com/Kunfury-blep/Blep-Fishing/wiki/PlacerholderAPI)
 - [McMMO](https://github.com/Kunfury-blep/Blep-Fishing/wiki/McMMO)
 - [Citizens](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Citizens-Support)
+- [World Guard](https://github.com/Kunfury-blep/Blep-Fishing/wiki/WorldGuard)
