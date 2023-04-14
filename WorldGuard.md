@@ -7,7 +7,8 @@ Blep Fishing now includes [WorldGuard](https://dev.bukkit.org/projects/worldguar
   - Sets the Region so that only that specific type of fish can be caught there.
 - bf-endgame \<True/False>
   - Areas with this flag enabled will be treated as if it were the [All Blue](https://github.com/Kunfury-blep/Blep-Fishing/wiki/All-Blue), meaning ALL fish can be caught in it.
-
+- bf-fishing \<Allow/Deny>
+  - Defines whether fish can be caught in this area. This flag respects inheritance, so you can deny fishing on the global region and have specific areas where custom fish can be caught.
 
 If multiple regions overlap where the player is fishing from, the flags will be combined and they will have a fish spawned following the normal rules in those areas. 
 
