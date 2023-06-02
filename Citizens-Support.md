@@ -8,3 +8,5 @@ To allow NPCs from Citizens to work as Blep Fishing markets simply run the comma
 > /npc command add bf sellfor \<p>
 
 while looking at them and it will begin working immediately. The \<p> is used by the Citizens plugin to insert the using players name into the command being run.
+
+**NOTE**: Citizens does not detect right clicks if a player is sneaking, so selling all fish at once and the selling of all fish in the [Fish Bag](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag)are not currently supported.
