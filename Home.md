@@ -7,8 +7,8 @@ The sidebar to the right contains a list of categories and useful pages with all
 # Some Useful Pages to Get You Started
 
 ## Installation/Use
-* [Installing Blep Fishing](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Installation)
-* [Blep Fishing's Commands](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands)
+* [Plugin Setup](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Installation)
+* [Commands](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Commands)
 
 ## Mechanics
 * [Fish Bag](https://github.com/Kunfury-blep/Blep-Fishing/wiki/Fish-Bag)
