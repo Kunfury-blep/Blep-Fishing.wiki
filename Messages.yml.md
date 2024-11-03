@@ -1,8 +1,6 @@
 # Messages Configuration
 Below are all of the messages you can edit within Blep Fishing, and descriptions for each.
 
-For an easy-to-use web configuration panel, click [here](https://kunfury-blep.github.io/Messages.html)!
-
 #### IMPORTANT THINGS TO NOTE:
 - **ALL Messages must be contained within quotation marks, ex "Message"**
 - **Color Codes are supported!** For a list of color codes, refer [here](https://htmlcolorcodes.com/minecraft-color-codes/).
