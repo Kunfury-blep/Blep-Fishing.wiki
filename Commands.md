@@ -75,26 +75,6 @@ This page will give details about available commands within Blep Fishing
 
 **Usage:** `/bf reload`
 
-## Tournament
->Lets the user interact with actively running tournaments.
-
-**Permission:** `bf.admin`
-
-**Usage:** `/bf Tournament _[action]_ [tournament name]`
-
-Available _Actions_:
-
-- `START` - Starts the named tournament if it is not currently running
-- `FINISH` - Completes the named tournament and rewards players as normal
-- `CANCEL` - Stops a tournament without rewarding any players
-
-## GetData
->Copies binary data for the item in your hand, and sends a clickable message to copy it to your clipboard. Used for adding custom items into Caskets or Tournament rewards.
-
-**Permission:** `bf.admin`
-
-**Usage:** `/bf GetData`
-
 ## Debug
 >Enables/Disables debug mode
 
