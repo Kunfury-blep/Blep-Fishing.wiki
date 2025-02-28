@@ -5,14 +5,14 @@
 Currently there is only one type of placeholder that can be made through Blep Fishing, though it is highly configurable.
 
 * **`%bf_top {Fish ID} {PLAYER, FISH, SIZE, COST, RARITY, DATE, SCORE}%`**
-* **`%bf_Fish {PLAYER, FISH, SIZE, COST, RARITY, DATE, SCORE} <fish ID>%`**
-* **`%bf_tournament {NAME, TIME, FISH_TYPE, PROGRESS, WINNER} <tournament id>`**
+* **`%bf_Fish <fish ID> {PLAYER, FISH, SIZE, COST, RARITY, DATE, SCORE}%`**
+* **`%bf_tournament <tournament ID> {NAME, TIME, FISH_TYPE, PROGRESS, WINNER}`**
 
 # Examples
   * %bf_top bluegill 1%  - This will return varied info on the best Bluegill that has been caught
   * %bf_top bluegill 1 Player% - This will return the name of the player who caught the largest Bluegill 
-  * %bf_tournament Time reel_in_the_river% - Returns the time remaining in the Reel in the River tournament
-  * %bf_Fish Player c9287d6f-94f7-4746-bcca-f79419295c9e%  - Returns the name of the player who caught the provided fish
+  * %bf_tournament reel_in_the_river Time% - Returns the time remaining in the Reel in the River tournament
+  * %bf_Fish c9287d6f-94f7-4746-bcca-f79419295c9e Player%  - Returns the name of the player who caught the provided fish
 
 # Placeholder Elements
 This section will go over each of the elements of the placeholder and what they reference
