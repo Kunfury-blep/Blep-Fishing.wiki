@@ -7,7 +7,7 @@ Currently there is only one type of placeholder that can be made through Blep Fi
 * **`%bf_Top <Fish Type ID} <Position> {PLAYER, FISH, SIZE, COST, RARITY, DATE, SCORE}%`**
 * **`%bf_Fish <Fish ID> {PLAYER, FISH, SIZE, COST, RARITY, DATE, SCORE}%`**
 * **`%bf_Tournament <Tournament ID> {NAME, TIME, FISH_TYPE, PROGRESS, WINNER}`**
-* **`%bf_Total_Caught <[Player UUID](https://mcuuid.net/)> {PLAYER, FISH, SIZE, COST, RARITY, DATE, SCORE}`**
+* **`%bf_Total_Caught <Player UUID> {PLAYER, FISH, SIZE, COST, RARITY, DATE, SCORE}`** _https://mcuuid.net/_
 
 # Examples
   * %bf_top bluegill 1%  - This will return varied info on the best Bluegill that has been caught
