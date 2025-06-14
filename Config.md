@@ -1,6 +1,4 @@
 # Config
-This section will explain what each line in the config does.
-If you'd like an easy-to-use configuration web panel, check it out [here](https://kunfury-blep.github.io/Blep%20Fishing.html)!
 
 ## Main Config
 
